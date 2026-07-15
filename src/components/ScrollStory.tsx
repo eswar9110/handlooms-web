@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react';
-import { gsap } from '../vendor/gsap';
-import { ScrollTrigger } from '../vendor/gsap/ScrollTrigger';
+import { gsap } from 'gsap';
+import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { media } from '../lib/media';
 
 gsap.registerPlugin(ScrollTrigger);
@@ -9,13 +9,13 @@ const STEPS = [
   {
     kicker: 'The Thread',
     title: 'It begins with a single thread.',
-    body: 'Spun by hand from the finest cotton and silk, each thread carries the memory of the soil it came from — a promise of what it will become.',
+    body: 'Spun by hand from the finest cotton and silk, each thread carries the memory of the soil it came from â€” a promise of what it will become.',
     img: media.weaverHands,
   },
   {
     kicker: 'The Loom',
     title: 'The loom remembers every hand.',
-    body: 'For generations, the wooden loom has been the heartbeat of the village. Each clack of the shuttle is a heartbeat — steady, patient, eternal.',
+    body: 'For generations, the wooden loom has been the heartbeat of the village. Each clack of the shuttle is a heartbeat â€” steady, patient, eternal.',
     img: media.weaveLoom,
   },
   {
@@ -27,7 +27,7 @@ const STEPS = [
   {
     kicker: 'The Heritage',
     title: 'And a tradition is reborn.',
-    body: 'What emerges is more than cloth. It is heritage made visible — a living tradition, woven for the generations yet to come.',
+    body: 'What emerges is more than cloth. It is heritage made visible â€” a living tradition, woven for the generations yet to come.',
     img: media.sareePink,
   },
 ];

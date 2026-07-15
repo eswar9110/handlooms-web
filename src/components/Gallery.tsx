@@ -1,13 +1,13 @@
 import { useEffect, useRef, useState } from 'react';
-import { gsap } from '../vendor/gsap';
-import { ScrollTrigger } from '../vendor/gsap/ScrollTrigger';
+import { gsap } from 'gsap';
+import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { X, ChevronLeft, ChevronRight } from 'lucide-react';
 import { media } from '../lib/media';
 
 gsap.registerPlugin(ScrollTrigger);
 
 const GALLERY = [
-  { src: media.sareePink, h: 'row-span-2', label: 'Silk · Varanasi' },
+  { src: media.sareePink, h: 'row-span-2', label: 'Silk Â· Varanasi' },
   { src: media.weaverHands, h: '', label: 'The Weaver' },
   { src: media.textileMarket, h: '', label: 'Bazaar' },
   { src: media.fabricDye, h: 'row-span-2', label: 'Natural Dye' },

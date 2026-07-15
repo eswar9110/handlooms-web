@@ -1,6 +1,6 @@
 import { useRef, type MouseEvent } from 'react';
-import { gsap } from '../vendor/gsap';
-import { ScrollTrigger } from '../vendor/gsap/ScrollTrigger';
+import { gsap } from 'gsap';
+import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { ArrowUpRight } from 'lucide-react';
 import { media } from '../lib/media';
 import { useReveal } from '../lib/useReveal';
@@ -11,7 +11,7 @@ const COLLECTIONS = [
   { name: 'Silk Sarees', desc: 'Lustrous mulberry silk, hand-woven with zari motifs.', img: media.sareePink, tag: 'Banarasi' },
   { name: 'Cotton Sarees', desc: 'Breathable handspun cotton, dyed in natural indigo.', img: media.sareeIndoor, tag: 'Khadi' },
   { name: 'Pochampally', desc: 'Geometric resist-dyed patterns from Telangana.', img: media.fabricIkat, tag: 'Ikat' },
-  { name: 'Ikat', desc: 'Threads tied and dyed before weaving — pure geometry.', img: media.fabricPattern, tag: 'Pochampally' },
+  { name: 'Ikat', desc: 'Threads tied and dyed before weaving â€” pure geometry.', img: media.fabricPattern, tag: 'Pochampally' },
   { name: 'Linen', desc: 'Crisp, cooling linen for the modern minimalist.', img: media.fabricStriped, tag: 'Bhagalpur' },
   { name: 'Kalamkari', desc: 'Hand-painted narratives with natural pigments.', img: media.fabricSwirl, tag: 'Andhra' },
 ];

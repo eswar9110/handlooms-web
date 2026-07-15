@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
-import { gsap } from '../vendor/gsap';
-import { ScrollTrigger } from '../vendor/gsap/ScrollTrigger';
+import { gsap } from 'gsap';
+import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { Play, X } from 'lucide-react';
 import { media } from '../lib/media';
 

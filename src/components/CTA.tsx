@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react';
-import { gsap } from '../vendor/gsap';
-import { ScrollTrigger } from '../vendor/gsap/ScrollTrigger';
+import { gsap } from 'gsap';
+import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { media } from '../lib/media';
 import { scrollToId } from '../lib/useLenis';
 import MagneticButton from './MagneticButton';

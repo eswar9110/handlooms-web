@@ -1,5 +1,5 @@
 import { useRef, type ReactNode, type MouseEvent } from 'react';
-import { gsap } from '../vendor/gsap';
+import { gsap } from 'gsap';
 import { ArrowRight } from 'lucide-react';
 
 interface MagneticButtonProps {

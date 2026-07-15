@@ -1,5 +1,5 @@
 import { useEffect, useRef } from 'react';
-import { gsap } from '../vendor/gsap';
+import { gsap } from 'gsap';
 
 /**
  * Interactive dual-element cursor: a small precise dot that follows instantly

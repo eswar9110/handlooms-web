@@ -1,19 +1,19 @@
 import { useEffect, useRef } from 'react';
-import { gsap } from '../vendor/gsap';
-import { ScrollTrigger } from '../vendor/gsap/ScrollTrigger';
+import { gsap } from 'gsap';
+import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { Leaf, Recycle, Sprout, HeartHandshake } from 'lucide-react';
 import { media } from '../lib/media';
 
 gsap.registerPlugin(ScrollTrigger);
 
 const PILLARS = [
-  { icon: Sprout, title: 'Natural Materials', desc: 'Organic cotton, ahimsa silk, and plant fibres — never synthetic.' },
+  { icon: Sprout, title: 'Natural Materials', desc: 'Organic cotton, ahimsa silk, and plant fibres â€” never synthetic.' },
   { icon: Leaf, title: 'Eco Friendly', desc: 'Natural dyes from roots and leaves. Zero chemical runoff.' },
   { icon: Recycle, title: 'Zero Waste', desc: 'Every offcut becomes patchwork, padding, or packaging.' },
   { icon: HeartHandshake, title: 'Supporting Artisans', desc: 'Fair wages, dignified work, and a future for the craft.' },
 ];
 
-/** Image comparison slider — drag to reveal woven vs. finished fabric. */
+/** Image comparison slider â€” drag to reveal woven vs. finished fabric. */
 function ComparisonSlider() {
   const wrap = useRef<HTMLDivElement>(null);
   const range = useRef<HTMLInputElement>(null);
@@ -36,7 +36,7 @@ function ComparisonSlider() {
       </div>
       <div className="comp-handle absolute top-0 bottom-0 z-10 w-0.5 bg-gold" style={{ left: '50%' }}>
         <div className="absolute top-1/2 left-1/2 flex h-10 w-10 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border-2 border-gold bg-bg/90 backdrop-blur dark:bg-primary-dark/90">
-          <span className="font-body text-xs font-bold text-gold">⇆</span>
+          <span className="font-body text-xs font-bold text-gold">â‡†</span>
         </div>
       </div>
       <input ref={range} type="range" min={0} max={100} defaultValue={50} className="absolute inset-0 z-20 h-full w-full cursor-ew-resize opacity-0" aria-label="Compare images" />
@@ -73,7 +73,7 @@ export default function Sustainability() {
             </h2>
             <p className="mt-7 max-w-lg font-body text-base font-light leading-relaxed text-primary/65 dark:text-beige/65 md:text-lg">
               True luxury leaves no scar. Every Vastra piece is made to last a lifetime and
-              return to the soil without a trace — proof that heritage and responsibility
+              return to the soil without a trace â€” proof that heritage and responsibility
               are woven from the same thread.
             </p>
 
@@ -95,7 +95,7 @@ export default function Sustainability() {
           <div className="sus-comp">
             <ComparisonSlider />
             <p className="mt-4 text-center font-body text-xs uppercase tracking-[0.18em] text-secondary dark:text-beige/50">
-              Drag to compare · raw thread to finished weave
+              Drag to compare Â· raw thread to finished weave
             </p>
           </div>
         </div>

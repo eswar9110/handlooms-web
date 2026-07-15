@@ -1,10 +1,9 @@
 import { useEffect, useState } from 'react';
-import { ScrollTrigger } from './vendor/gsap/ScrollTrigger';
+import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { useLenis } from './lib/useLenis';
 import { useTheme } from './lib/useTheme';
 import Loader from './components/Loader';
 import Cursor from './components/Cursor';
-import BackgroundGradient from './components/BackgroundGradient';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import ScrollStory from './components/ScrollStory';
@@ -42,7 +41,6 @@ export default function App() {
     <>
       {!loaded && <Loader onComplete={() => setLoaded(true)} />}
       <Cursor />
-      <BackgroundGradient />
       <Navbar theme={theme} onToggleTheme={toggle} />
 
       <main>

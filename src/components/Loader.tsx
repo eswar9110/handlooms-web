@@ -1,8 +1,8 @@
 import { useEffect, useRef, useState } from 'react';
-import { gsap } from '../vendor/gsap';
+import { gsap } from 'gsap';
 
 /**
- * Cinematic loading screen — animated brand reveal with a weaving-thread motif,
+ * Cinematic loading screen â€” animated brand reveal with a weaving-thread motif,
  * progress counter, and smooth curtain exit.
  */
 export default function Loader({ onComplete }: { onComplete: () => void }) {
@@ -61,7 +61,6 @@ export default function Loader({ onComplete }: { onComplete: () => void }) {
 
   return (
     <div ref={rootRef} className="fixed inset-0 z-[200] flex flex-col items-center justify-center bg-primary loader-curtain">
-      <div className="grain" />
       {/* weaving threads motif */}
       <div className="flex flex-col gap-1.5 mb-10 overflow-hidden">
         {[0, 1, 2, 3, 4].map((i) => (
@@ -77,7 +76,7 @@ export default function Loader({ onComplete }: { onComplete: () => void }) {
         V<span className="gold-text">a</span>stra
       </h1>
       <p className="loader-sub mt-4 eyebrow text-gold/80 opacity-0 translate-y-3">
-        Indian Handloom · Est. 1974
+        Indian Handloom Â· Est. 1974
       </p>
 
       <div className="absolute bottom-10 flex items-center gap-4">

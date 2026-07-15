@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react';
-import { gsap } from '../vendor/gsap';
-import { ScrollTrigger } from '../vendor/gsap/ScrollTrigger';
+import { gsap } from 'gsap';
+import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { Star } from 'lucide-react';
 import { media } from '../lib/media';
 
@@ -8,7 +8,7 @@ gsap.registerPlugin(ScrollTrigger);
 
 const TESTIMONIALS = [
   { name: 'Ananya Reddy', role: 'Patron, Hyderabad', quote: 'The Pochampally Ikat I bought feels like wearing a piece of living history. The craftsmanship is simply unmatched.', img: media.avatar1, rating: 5 },
-  { name: 'Meera Krishnan', role: 'Collector, Chennai', quote: 'Each saree arrives like a heirloom — the hand, the weight, the imperfection that proves it is human. Vastra has spoiled me for anything else.', img: media.sareePink2, rating: 5 },
+  { name: 'Meera Krishnan', role: 'Collector, Chennai', quote: 'Each saree arrives like a heirloom â€” the hand, the weight, the imperfection that proves it is human. Vastra has spoiled me for anything else.', img: media.sareePink2, rating: 5 },
   { name: 'Priya Nair', role: 'Architect, Mumbai', quote: 'I have worn my Kalamkari linen for three years and it only grows more beautiful. This is what sustainability should feel like.', img: media.sareeElegant, rating: 5 },
 ];
 

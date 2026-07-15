@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react';
-import { gsap } from '../vendor/gsap';
-import { ScrollTrigger } from '../vendor/gsap/ScrollTrigger';
+import { gsap } from 'gsap';
+import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { media } from '../lib/media';
 
 gsap.registerPlugin(ScrollTrigger);
@@ -74,7 +74,7 @@ export default function Heritage() {
           <p className="mt-7 max-w-lg font-body text-base font-light leading-relaxed text-primary/70 dark:text-beige/70 md:text-lg">
             Our artisans have preserved India's weaving traditions for generations.
             From the looms of Varanasi to the dye pits of Jaipur, every Vastra piece
-            is a chapter in an unbroken story — one we are honoured to continue.
+            is a chapter in an unbroken story â€” one we are honoured to continue.
           </p>
 
           <div className="mt-12 grid grid-cols-2 gap-x-8 gap-y-10">

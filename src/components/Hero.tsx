@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react';
-import { gsap } from '../vendor/gsap';
-import { ScrollTrigger } from '../vendor/gsap/ScrollTrigger';
+import { gsap } from 'gsap';
+import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { Play } from 'lucide-react';
 import { media, heroHeadline } from '../lib/media';
 import { scrollToId } from '../lib/useLenis';
@@ -66,7 +66,7 @@ export default function Hero() {
 
       {/* Content */}
       <div className="hero-content relative z-10 flex h-full flex-col items-center justify-center px-6 text-center">
-        <p className="hero-sub eyebrow mb-7 text-gold/90">Heritage · Handmade · Timeless</p>
+        <p className="hero-sub eyebrow mb-7 text-gold/90">Heritage Â· Handmade Â· Timeless</p>
         <h1 className="font-display text-[12vw] leading-[0.95] tracking-tight text-beige sm:text-7xl md:text-8xl lg:text-[7.5rem]">
           {heroHeadline.map((line, i) => (
             <span key={i} className="hero-line block overflow-hidden py-1">
@@ -77,7 +77,7 @@ export default function Hero() {
           ))}
         </h1>
         <p className="hero-sub mt-8 max-w-xl font-body text-base font-light leading-relaxed text-beige/80 md:text-lg">
-          Every thread tells a story of heritage, craftsmanship, and timeless elegance —
+          Every thread tells a story of heritage, craftsmanship, and timeless elegance â€”
           woven by master artisans across India.
         </p>
 

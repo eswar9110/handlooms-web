@@ -1,17 +1,17 @@
 import { useEffect, useRef } from 'react';
-import { gsap } from '../vendor/gsap';
-import { ScrollTrigger } from '../vendor/gsap/ScrollTrigger';
+import { gsap } from 'gsap';
+import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { Sprout, Palette, Hammer, Search, Sparkles } from 'lucide-react';
 import { media } from '../lib/media';
 
 gsap.registerPlugin(ScrollTrigger);
 
 const STEPS = [
-  { n: '01', icon: Sprout, title: 'Cotton Selection', desc: 'The finest handpicked fibres — long-staple, sun-dried, sorted by touch.', img: media.fabricThreads },
+  { n: '01', icon: Sprout, title: 'Cotton Selection', desc: 'The finest handpicked fibres â€” long-staple, sun-dried, sorted by touch.', img: media.fabricThreads },
   { n: '02', icon: Palette, title: 'Natural Dyeing', desc: 'Indigo, madder, turmeric. Pigments drawn from roots, leaves and minerals.', img: media.fabricDye },
   { n: '03', icon: Hammer, title: 'Hand Weaving', desc: 'On wooden looms, the shuttle dances for days. No machine, no shortcut.', img: media.weaveLoom },
   { n: '04', icon: Search, title: 'Quality Inspection', desc: 'Every metre examined by hand under natural light. Only the flawless pass.', img: media.fabricLoom },
-  { n: '05', icon: Sparkles, title: 'Ready to Wear', desc: 'Pressed, folded, and wrapped — a tradition ready to be lived in.', img: media.sareeElegant },
+  { n: '05', icon: Sparkles, title: 'Ready to Wear', desc: 'Pressed, folded, and wrapped â€” a tradition ready to be lived in.', img: media.sareeElegant },
 ];
 
 export default function Craftsmanship() {
